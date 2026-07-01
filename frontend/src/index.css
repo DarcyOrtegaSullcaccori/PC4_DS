@@ -1,0 +1,13 @@
+* { box-sizing: border-box; border-radius: 0 !important; font-family: Arial, sans-serif; }
+body { margin: 0; padding: 1rem; background: #fff; color: #111; }
+h1 { font-size: 1.2rem; }
+h2 { font-size: 1rem; border-bottom: 1px solid #000; padding-bottom: .25rem; }
+nav button { margin-right: .5rem; padding: .4rem .8rem; border: 1px solid #000; background: #eee; cursor: pointer; }
+nav button.active { background: #000; color: #fff; }
+form { display: flex; flex-direction: column; gap: .4rem; max-width: 360px; margin-bottom: 1rem; }
+input, select, textarea, button { padding: .35rem; border: 1px solid #000; }
+button[type="submit"], button.action { background: #000; color: #fff; cursor: pointer; padding: .5rem; }
+table { border-collapse: collapse; width: 100%; margin-top: .5rem; }
+td, th { border: 1px solid #000; padding: .3rem; text-align: left; font-size: .85rem; }
+.tag { border: 1px solid #000; padding: 0 .3rem; font-size: .75rem; }
+.section { border: 1px solid #ccc; padding: .8rem; margin-bottom: 1rem; }
